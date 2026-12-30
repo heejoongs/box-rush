@@ -3,6 +3,21 @@
 	<head>
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
+		<script>
+(function () {
+	var mine = '0.3';
+	fetch('version.txt?t=' + Date.now(), {cache: 'no-store'}).then(function (r) {
+		return r.ok ? r.text() : mine;
+	}).then(function (text) {
+		var newest = text.trim();
+		var url = new URL(location.href);
+		if (newest !== mine && url.searchParams.get('v') !== newest) {
+			url.searchParams.set('v', newest);
+			location.replace(url);
+		}
+	}).catch(function () {});
+}());
+</script>
 		<title>Box Rush Truck</title>
 		<style>
 html, body, #canvas {
@@ -111,7 +126,7 @@ body {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":1431100,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","mainPack":"index.pck?v=0.3","experimentalVK":false,"fileSizes":{"index.pck?v=0.3":1431388,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
