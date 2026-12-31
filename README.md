@@ -1,7 +1,8 @@
 # Box Rush
 
-택배 상자를 쌓아 출고하는 블록 퍼즐 (시험판)
+택배 상자 퍼즐 게임 (시험판)
 
-플레이: https://heejoongs.github.io/box-rush/
+- 트럭에 상자 싣기: https://heejoongs.github.io/box-rush/truck/
+- 이전 버전, 떨어지는 상자 쌓기: https://heejoongs.github.io/box-rush/
 
 Godot Engine 4.8로 제작. 글꼴: Galmuri (SIL OFL 1.1, Galmuri-OFL.md)
