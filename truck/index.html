@@ -5,7 +5,7 @@
 		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
 		<script>
 (function () {
-	var mine = '1.9';
+	var mine = '1.10';
 	fetch('version.txt?t=' + Date.now(), {cache: 'no-store'}).then(function (r) {
 		return r.ok ? r.text() : mine;
 	}).then(function (text) {
@@ -126,7 +126,7 @@ body {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","mainPack":"index.pck?v=1.9","experimentalVK":false,"fileSizes":{"index.pck?v=1.9":1780528,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","mainPack":"index.pck?v=1.10","experimentalVK":false,"fileSizes":{"index.pck?v=1.10":1797944,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
